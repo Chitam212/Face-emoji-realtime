@@ -1,0 +1,5 @@
+=== Emotion Little VGG Evaluation ===
+
+Validation Loss      : 1.0541
+Validation Accuracy  : 0.6052
+Validation Precision : 0.7491
