@@ -1,0 +1,5 @@
+=== MobileNetV2 Fine-tune Result ===
+
+Validation Loss     : 1.1612
+Validation Accuracy : 0.5697
+Validation Precision: 0.6991
